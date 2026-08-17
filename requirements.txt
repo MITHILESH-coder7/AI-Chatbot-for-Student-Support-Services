@@ -1,0 +1,6 @@
+streamlit
+langchain-groq
+python-dotenv
+pypdf
+gTTS
+streamlit-mic-recorder
